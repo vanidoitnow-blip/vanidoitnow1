@@ -1,0 +1,39 @@
+year    city    floor   price
+2000   walaja   3      1000
+2001   Vellore  4      2000
+2002   Chennai   5     3000
+2003   42madurai 6     4000
+
+
+Column based understand:
+
+Numerical Columns ---> (Year floor price)
+Object Columns ---> (City)
+
+Data Types:
+
+Numerics (int, float)
+Object
+
+Row based understanding:
+
+Continuous Data ---> (Year, Price, floor)(Regression)
+Non-Continuous Data ---> (City)(Categorical data)
+
+year   movie_name    Verdict   price
+2020    96              ALB     1000
+2001    3               HIT      2000
+2002    Nan              MH        3000
+
+======================================================
+
+player_name    education     city
+dhoni           doc           chennai
+kohli           master        bangalore
+ashwin          diploma       rajasthan
+rohit           bachelor      mumbai
+
+Col: DataType : Object
+Row: Categorical Data
+        Nominal - (player_name, city)
+        Ordinal - (education)
